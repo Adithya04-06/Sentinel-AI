@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+pydantic
+pandas
+joblib
+scikit-learn
+reportlab
+requests
+python-dotenv
+pillow
+numpy
+pymupdf
+python-multipart
+httpx
+paddleocr
+paddlepaddle

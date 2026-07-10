@@ -1,0 +1,28 @@
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Virtual environments
+env/
+
+# Environment variables
+.env
+
+# Machine Learning Models
+*.pkl
+
+# Node
+node_modules/
+
+# Frontend build
+dist/
+build/
+
+# IDE
+.vscode/
+
+# Outputs
+outputs/
+*.pdf

@@ -1,0 +1,122 @@
+vendor_id,vendor_name,vendor_type,industry,city,state,vendor_age_days,vendor_rating,avg_invoice_amount,invoice_std,gst_number,payment_terms,active
+VEN0001,Pingle-Dugar,Trusted,Cloud,Kochi,Kerala,2192,4.75,900000,90000,13DERPK5425A1Z5,Net15,True
+VEN0002,Balakrishnan LLC,New,Telecom,Pune,Maharashtra,996,4.41,250000,25000,13HEASS9751U1Z5,Net45,True
+VEN0003,Saha-Oommen,New,Telecom,Coimbatore,Tamil Nadu,1065,3.96,250000,25000,34EYXXP4139Z1Z5,Net45,True
+VEN0004,Bumb-Sankar,Suspicious,Networking,Chennai,Tamil Nadu,130,2.81,500000,60000,12TVZND6915T1Z5,Net60,True
+VEN0005,Mody Inc,New,Networking,Kochi,Kerala,711,4.4,500000,60000,32IZQLN1235H1Z5,Net30,True
+VEN0006,"Ahuja, Choudhary and Acharya",Trusted,Hardware,Bengaluru,Karnataka,2241,4.85,450000,50000,17BAINH4578S1Z5,Net60,True
+VEN0007,"Nadkarni, Balakrishnan and Sagar",New,Networking,Ahmedabad,Gujarat,689,4.45,500000,60000,13CLLMS6904K1Z5,Net15,True
+VEN0008,Uppal-Sarna,New,Networking,Mumbai,Maharashtra,1218,3.95,500000,60000,14KHGYL8509A1Z5,Net15,True
+VEN0009,Gala Ltd,New,Networking,Hyderabad,Telangana,1285,4.13,500000,60000,16WXEAK9726X1Z5,Net60,True
+VEN0010,Mitter Inc,Suspicious,Cloud,Mumbai,Maharashtra,109,2.89,900000,90000,28TBIBM9505F1Z5,Net15,True
+VEN0011,Kala and Sons,Trusted,Manufacturing,Bengaluru,Karnataka,2963,4.84,550000,70000,22DXGPQ4559G1Z5,Net45,True
+VEN0012,Sem and Sons,Trusted,Networking,Pune,Maharashtra,4751,4.7,500000,60000,30HITBL9902I1Z5,Net30,True
+VEN0013,"Saha, Ramachandran and Chaudhry",New,Office Supplies,Bengaluru,Karnataka,1056,4.5,60000,8000,19EVSPZ6082V1Z5,Net15,True
+VEN0014,Saraf Ltd,Trusted,Cloud,Pune,Maharashtra,2438,4.56,900000,90000,33OHPSF6249B1Z5,Net15,True
+VEN0015,Din-Kar,Trusted,Maintenance,Pune,Maharashtra,3366,4.52,120000,15000,34DZELS5196E1Z5,Net15,True
+VEN0016,Reddy LLC,Trusted,Office Supplies,Coimbatore,Tamil Nadu,3760,4.78,60000,8000,14BJYZB3663R1Z5,Net60,True
+VEN0017,"Goel, Gill and Mandal",New,Manufacturing,Hyderabad,Telangana,784,4.54,550000,70000,15ZVWAT3988Z1Z5,Net30,True
+VEN0018,"Kala, Tak and Kaur",New,Consulting,Hyderabad,Telangana,521,4.43,700000,80000,22WWFVL3720G1Z5,Net60,True
+VEN0019,Sha-Suresh,Trusted,Office Supplies,Pune,Maharashtra,3143,4.93,60000,8000,21QKZNY1919I1Z5,Net15,True
+VEN0020,Sridhar-Bhandari,Trusted,Software,Coimbatore,Tamil Nadu,4984,4.72,650000,70000,35IPNKO2709R1Z5,Net30,True
+VEN0021,Singh LLC,Trusted,Office Supplies,Noida,Uttar Pradesh,4720,4.53,60000,8000,20QRDXN6365G1Z5,Net60,True
+VEN0022,Mukhopadhyay Inc,Trusted,Maintenance,Hyderabad,Telangana,3232,4.81,120000,15000,22OAHLP6442P1Z5,Net30,True
+VEN0023,Virk PLC,New,Software,Pune,Maharashtra,986,4.21,650000,70000,12VTRFF0248C1Z5,Net60,True
+VEN0024,"Manne, Misra and Batta",Suspicious,Maintenance,Coimbatore,Tamil Nadu,443,2.75,120000,15000,25KDRXW8728W1Z5,Net60,True
+VEN0025,Cherian-Dewan,Trusted,Hardware,Kochi,Kerala,2497,4.62,450000,50000,24DMNOI7488N1Z5,Net60,True
+VEN0026,Bobal-Ranganathan,Trusted,Cloud,Ahmedabad,Gujarat,3012,4.73,900000,90000,36QTNQH0223R1Z5,Net15,True
+VEN0027,Wali and Sons,Trusted,Cloud,Hyderabad,Telangana,4842,4.62,900000,90000,14SBKOK2495W1Z5,Net15,True
+VEN0028,"Dave, Bhat and Patil",Trusted,Manufacturing,Noida,Uttar Pradesh,3440,4.74,550000,70000,19TWYKT5622N1Z5,Net60,True
+VEN0029,Halder Group,Trusted,Hardware,Noida,Uttar Pradesh,4781,4.67,450000,50000,35KEMDQ0350U1Z5,Net60,True
+VEN0030,Tandon-Luthra,New,Cloud,Ahmedabad,Gujarat,832,3.95,900000,90000,22ILIWH9484X1Z5,Net15,True
+VEN0031,Nayar Ltd,Trusted,Office Supplies,Mumbai,Maharashtra,4669,4.83,60000,8000,11TYFAD1652W1Z5,Net45,True
+VEN0032,Devi-Hayre,Trusted,Office Supplies,Hyderabad,Telangana,4942,4.8,60000,8000,13UEIPY5939G1Z5,Net15,True
+VEN0033,"Bandi, Loke and Dugar",Trusted,Manufacturing,Mumbai,Maharashtra,3235,4.55,550000,70000,31PDZUJ4353N1Z5,Net60,True
+VEN0034,"Konda, Ranganathan and Shroff",Trusted,Software,Noida,Uttar Pradesh,4603,4.98,650000,70000,36LDENQ6974X1Z5,Net45,True
+VEN0035,"Vasa, Bail and Hans",Trusted,Office Supplies,Mumbai,Maharashtra,2354,4.92,60000,8000,18WGMPJ0812Z1Z5,Net45,True
+VEN0036,Parikh and Sons,Trusted,Office Supplies,Pune,Maharashtra,4872,4.94,60000,8000,18ONEGK5247O1Z5,Net15,True
+VEN0037,Rout-Chakrabarti,Trusted,Software,Pune,Maharashtra,4833,4.61,650000,70000,17HPMNL7372I1Z5,Net30,True
+VEN0038,Pandya-Bose,Trusted,Software,Mumbai,Maharashtra,4194,4.66,650000,70000,34RETHP7598J1Z5,Net30,True
+VEN0039,Sharaf-Chakrabarti,Trusted,Office Supplies,Hyderabad,Telangana,4900,4.65,60000,8000,27DBBHY6710J1Z5,Net60,True
+VEN0040,"Basu, Khare and Goyal",Trusted,Training,Ahmedabad,Gujarat,2210,4.67,80000,10000,18YMVKB6015J1Z5,Net15,True
+VEN0041,"Dugar, Bera and Vig",Trusted,Networking,Bengaluru,Karnataka,3704,4.78,500000,60000,29PQUJX2545B1Z5,Net15,True
+VEN0042,"Mannan, Rattan and Konda",Trusted,Networking,Mumbai,Maharashtra,2332,4.63,500000,60000,15GOEKR4022O1Z5,Net15,True
+VEN0043,Sangha Group,Trusted,Networking,Pune,Maharashtra,4560,4.89,500000,60000,28RYLOQ9801J1Z5,Net45,True
+VEN0044,"Dube, Chandran and Shere",Trusted,Training,Bengaluru,Karnataka,3245,4.73,80000,10000,32KHOLP8760H1Z5,Net15,True
+VEN0045,"Bath, Aggarwal and Parmer",Trusted,Consulting,Coimbatore,Tamil Nadu,2717,4.52,700000,80000,25NLHZL8944K1Z5,Net15,True
+VEN0046,Behl-Sunder,Trusted,Cloud,Delhi,Delhi,4029,4.71,900000,90000,19RKTAC2178A1Z5,Net60,True
+VEN0047,"Pandey, Bhatia and Khare",Trusted,Maintenance,Chennai,Tamil Nadu,3481,4.59,120000,15000,29TQTFO9461U1Z5,Net30,True
+VEN0048,Sandhu-Johal,Trusted,Cloud,Pune,Maharashtra,4262,4.78,900000,90000,23CZXLD8475I1Z5,Net60,True
+VEN0049,"Nayak, Chaudhry and Sen",New,Training,Ahmedabad,Gujarat,1428,3.99,80000,10000,14JXNWW2749Q1Z5,Net45,True
+VEN0050,Loyal PLC,Suspicious,Hardware,Pune,Maharashtra,551,3.44,450000,50000,14LMITJ9892M1Z5,Net30,True
+VEN0051,"Bhavsar, Saraf and Rana",Trusted,Maintenance,Chennai,Tamil Nadu,3937,4.66,120000,15000,32XJZUQ1919K1Z5,Net15,True
+VEN0052,Kunda-Kurian,Trusted,Training,Bengaluru,Karnataka,3871,4.76,80000,10000,10SKREM9366K1Z5,Net60,True
+VEN0053,"Boase, Kurian and Tak",Trusted,Office Supplies,Ahmedabad,Gujarat,2147,4.94,60000,8000,29BQXZT4068O1Z5,Net30,True
+VEN0054,"Korpal, Subramanian and Bhasin",New,Consulting,Chennai,Tamil Nadu,414,3.84,700000,80000,19JLGKR1163V1Z5,Net30,True
+VEN0055,Tailor-Murty,Trusted,Training,Coimbatore,Tamil Nadu,3888,4.57,80000,10000,30GGAUX6143S1Z5,Net45,True
+VEN0056,Dhingra Inc,Trusted,Maintenance,Pune,Maharashtra,3237,4.73,120000,15000,16ZWCJJ2608M1Z5,Net45,True
+VEN0057,"Murthy, Sethi and Sangha",Suspicious,Hardware,Coimbatore,Tamil Nadu,100,3.62,450000,50000,29TVXUF8212Y1Z5,Net30,True
+VEN0058,Gaba Group,Trusted,Software,Chennai,Tamil Nadu,3805,4.65,650000,70000,11PTCHT1159Q1Z5,Net45,True
+VEN0059,Mallick Group,Trusted,Cloud,Pune,Maharashtra,3973,4.96,900000,90000,35HWUMB7266M1Z5,Net45,True
+VEN0060,Boase PLC,New,Software,Noida,Uttar Pradesh,1398,3.81,650000,70000,13LRRPV9120R1Z5,Net45,True
+VEN0061,Mander Inc,Trusted,Manufacturing,Mumbai,Maharashtra,4602,4.82,550000,70000,36MSQDB0912R1Z5,Net30,True
+VEN0062,"Rajagopalan, Puri and Bahl",Trusted,Maintenance,Ahmedabad,Gujarat,4852,4.69,120000,15000,27KTEKC4490L1Z5,Net30,True
+VEN0063,"Sachdeva, Shankar and Kumar",Trusted,Training,Ahmedabad,Gujarat,3485,4.98,80000,10000,13ZJXQB2998C1Z5,Net30,True
+VEN0064,Shah-Murty,Trusted,Manufacturing,Chennai,Tamil Nadu,3366,4.53,550000,70000,17ZUFVO5827Z1Z5,Net15,True
+VEN0065,"Bhandari, Dass and Som",Trusted,Consulting,Hyderabad,Telangana,4212,4.99,700000,80000,18UCWDJ7502E1Z5,Net60,True
+VEN0066,Deshpande-Saxena,Trusted,Telecom,Bengaluru,Karnataka,3950,4.87,250000,25000,24UNCNY0785O1Z5,Net15,True
+VEN0067,Agate PLC,Trusted,Hardware,Ahmedabad,Gujarat,3746,4.92,450000,50000,31CSLXI1165W1Z5,Net45,True
+VEN0068,"Virk, Bhatia and Sekhon",Trusted,Maintenance,Coimbatore,Tamil Nadu,3858,4.77,120000,15000,26PCSWQ7724H1Z5,Net60,True
+VEN0069,Upadhyay-Parmar,Trusted,Office Supplies,Ahmedabad,Gujarat,4988,4.7,60000,8000,13IIGYR4004X1Z5,Net45,True
+VEN0070,Narang Inc,Trusted,Cloud,Kochi,Kerala,4300,4.53,900000,90000,27IDJRT8796L1Z5,Net15,True
+VEN0071,Khare Inc,Trusted,Manufacturing,Kochi,Kerala,4689,4.61,550000,70000,25FCVJT5889T1Z5,Net15,True
+VEN0072,Suri PLC,Trusted,Manufacturing,Pune,Maharashtra,3119,4.51,550000,70000,32TXJED6079C1Z5,Net30,True
+VEN0073,Kaur-Chana,Trusted,Maintenance,Noida,Uttar Pradesh,2644,4.73,120000,15000,21IIYPW1700O1Z5,Net60,True
+VEN0074,"Mistry, Rajan and Kumer",Trusted,Training,Coimbatore,Tamil Nadu,3118,4.72,80000,10000,16TCLHR4603T1Z5,Net15,True
+VEN0075,"Kota, Bala and Madan",Trusted,Hardware,Mumbai,Maharashtra,2865,4.65,450000,50000,34DGIAT1375V1Z5,Net45,True
+VEN0076,"Chad, Raj and Varkey",New,Software,Noida,Uttar Pradesh,386,4.49,650000,70000,23AXWOO7410K1Z5,Net30,True
+VEN0077,"Borde, Deep and Sawhney",Suspicious,Manufacturing,Ahmedabad,Gujarat,420,3.58,550000,70000,12LCLKC8727C1Z5,Net15,True
+VEN0078,Bal PLC,Suspicious,Telecom,Kochi,Kerala,407,2.75,250000,25000,21SVVGD1676F1Z5,Net60,True
+VEN0079,"Nagar, Deol and Setty",New,Training,Coimbatore,Tamil Nadu,1219,4.41,80000,10000,31YOQQW6104J1Z5,Net45,True
+VEN0080,Nayak-Golla,Trusted,Manufacturing,Chennai,Tamil Nadu,2303,4.68,550000,70000,19MAJHQ9053S1Z5,Net15,True
+VEN0081,"Gola, Kala and Karpe",New,Training,Coimbatore,Tamil Nadu,958,4.32,80000,10000,29MDBCX3751H1Z5,Net60,True
+VEN0082,"Mohanty, Sahni and Sundaram",Trusted,Training,Kochi,Kerala,2650,4.76,80000,10000,21JHKIP7600V1Z5,Net60,True
+VEN0083,"Kaul, Prakash and Gokhale",New,Consulting,Pune,Maharashtra,607,4.38,700000,80000,20CRXIR6170R1Z5,Net60,True
+VEN0084,Memon-Dalal,Trusted,Office Supplies,Hyderabad,Telangana,4807,4.84,60000,8000,26CRNAI9371E1Z5,Net30,True
+VEN0085,Konda LLC,Trusted,Software,Pune,Maharashtra,2414,4.92,650000,70000,26UVWAI7131W1Z5,Net30,True
+VEN0086,"Mody, Krish and Dua",Suspicious,Training,Chennai,Tamil Nadu,293,3.03,80000,10000,24PTUGG9791V1Z5,Net60,True
+VEN0087,"Badal, Yogi and Cherian",Suspicious,Training,Pune,Maharashtra,564,3.51,80000,10000,26KEFPW0439W1Z5,Net15,True
+VEN0088,Rout-Bali,Trusted,Consulting,Bengaluru,Karnataka,3117,4.88,700000,80000,24XDLYF4300Q1Z5,Net45,True
+VEN0089,Sethi Group,Suspicious,Networking,Noida,Uttar Pradesh,433,3.79,500000,60000,17AYVQU1286E1Z5,Net60,True
+VEN0090,Vasa-Chopra,Trusted,Training,Coimbatore,Tamil Nadu,2324,4.5,80000,10000,10GVOSN1230N1Z5,Net60,True
+VEN0091,Bhakta-Sen,Suspicious,Software,Bengaluru,Karnataka,561,3.59,650000,70000,29NQOSH0351V1Z5,Net15,True
+VEN0092,Borah Ltd,New,Telecom,Delhi,Delhi,1377,3.85,250000,25000,27NZOKM6920Z1Z5,Net15,True
+VEN0093,Nori LLC,New,Office Supplies,Mumbai,Maharashtra,512,4.39,60000,8000,34PTDJI6869P1Z5,Net30,True
+VEN0094,Savant Group,New,Cloud,Bengaluru,Karnataka,1237,4.37,900000,90000,11HBFBY5952Y1Z5,Net30,True
+VEN0095,Toor Ltd,Trusted,Consulting,Delhi,Delhi,2195,4.93,700000,80000,30IDJXT8394P1Z5,Net45,True
+VEN0096,Dhar Group,Trusted,Telecom,Pune,Maharashtra,4978,4.9,250000,25000,23CPVOI0636N1Z5,Net30,True
+VEN0097,Bera Group,New,Training,Delhi,Delhi,1022,4.16,80000,10000,29ZHZYB6386A1Z5,Net30,True
+VEN0098,"Sharaf, Halder and Tak",Trusted,Manufacturing,Ahmedabad,Gujarat,2275,4.52,550000,70000,17UJJOP6937S1Z5,Net30,True
+VEN0099,"Sankaran, Contractor and Edwin",Trusted,Telecom,Delhi,Delhi,4660,4.7,250000,25000,18GCTMK5224T1Z5,Net45,True
+VEN0100,Prabhu and Sons,Trusted,Training,Mumbai,Maharashtra,2303,4.56,80000,10000,24ESZVZ9675J1Z5,Net45,True
+VEN0101,Sharma PLC,Trusted,Cloud,Hyderabad,Telangana,4083,4.9,900000,90000,17DFDUA5385T1Z5,Net15,True
+VEN0102,Mohan Group,Suspicious,Software,Pune,Maharashtra,540,3.02,650000,70000,26KKODI0451Y1Z5,Net30,True
+VEN0103,Nayar-Bir,Suspicious,Cloud,Noida,Uttar Pradesh,106,3.15,900000,90000,36DDEIS3988I1Z5,Net30,True
+VEN0104,"Agarwal, Hora and Chanda",Trusted,Telecom,Pune,Maharashtra,3240,4.56,250000,25000,29NNEYE6768S1Z5,Net15,True
+VEN0105,Dara PLC,Trusted,Hardware,Bengaluru,Karnataka,4627,4.52,450000,50000,34OQTKQ4629P1Z5,Net30,True
+VEN0106,Mann-Golla,Trusted,Maintenance,Pune,Maharashtra,4820,4.73,120000,15000,11EKMID8393M1Z5,Net30,True
+VEN0107,Ravel-More,Trusted,Office Supplies,Kochi,Kerala,3307,4.78,60000,8000,17MGGCH3628F1Z5,Net45,True
+VEN0108,Kaul PLC,Trusted,Manufacturing,Delhi,Delhi,2652,4.59,550000,70000,25ZMWMC3425B1Z5,Net15,True
+VEN0109,Saraf LLC,Suspicious,Consulting,Ahmedabad,Gujarat,531,3.28,700000,80000,19NWLWS7345G1Z5,Net45,True
+VEN0110,"Ganguly, Bedi and Sem",New,Telecom,Pune,Maharashtra,1332,3.86,250000,25000,24THZRD9373L1Z5,Net30,True
+VEN0111,Bala-Dutta,Trusted,Networking,Coimbatore,Tamil Nadu,4048,4.75,500000,60000,11BDIML6536F1Z5,Net60,True
+VEN0112,"Shetty, Bala and Chawla",Suspicious,Manufacturing,Pune,Maharashtra,569,3.27,550000,70000,36NMOMA3143X1Z5,Net15,True
+VEN0113,"Mutti, Pathak and Bhat",Trusted,Manufacturing,Ahmedabad,Gujarat,4685,4.63,550000,70000,35ZPFBM5773V1Z5,Net30,True
+VEN0114,Cheema and Sons,Trusted,Hardware,Coimbatore,Tamil Nadu,2450,4.97,450000,50000,16AIDRK7987B1Z5,Net30,True
+VEN0115,Khare-Loyal,Trusted,Telecom,Mumbai,Maharashtra,4712,4.78,250000,25000,25NIEXI3776W1Z5,Net45,True
+VEN0116,"Mand, Mukhopadhyay and Arora",Trusted,Manufacturing,Ahmedabad,Gujarat,3009,4.6,550000,70000,18OFZHH2733Z1Z5,Net45,True
+VEN0117,Hegde-Zachariah,New,Consulting,Bengaluru,Karnataka,1412,4.26,700000,80000,22XKIUD0909U1Z5,Net45,True
+VEN0118,"Rege, Sen and Mahajan",Trusted,Training,Mumbai,Maharashtra,4206,4.6,80000,10000,18YSDQP2656B1Z5,Net15,True
+VEN0119,"Jain, Dora and Suresh",Trusted,Maintenance,Delhi,Delhi,2411,4.86,120000,15000,31UAOYK9841J1Z5,Net45,True
+VEN0120,"Varkey, Setty and Dass",New,Consulting,Chennai,Tamil Nadu,483,4.53,700000,80000,30ONSYX1819M1Z5,Net60,True
+VEN0121,Vendor Acme Office Supplies Pvt. Ltd.,Trusted,Office Supplies,Bengaluru,Karnataka,1200,4.8,60000,8000,29ABCDE1234F1Z5,Net30,True
